@@ -1,0 +1,15 @@
+{
+  "name": "@revencoder/anonymous-shared",
+  "version": "1.0.0",
+  "description": "Shared models & config for anonymous bot",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["telegram", "bot", "mongodb"],
+  "author": "revencoder",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "^7.0.0"
+  }
+}
